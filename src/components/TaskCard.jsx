@@ -84,7 +84,6 @@ export default function TaskCard({ task }) {
             <div className="mt-13 flex justify-between">
               <div className="space-y-3">
                 <p className='pt-3'><strong>⌛ Duration:</strong> <span>{task.duration || 'Not specified'}</span></p>
-                <p><strong>📂 Category:</strong> {task.category || 'Uncategorized'}</p>
                 <p className='pt-3'><strong>🏆 Reward:</strong> <span className="text-green-600 font-semibold">+{task.xp || 0} XP</span></p>
                 <p className='pt-3'><strong>🔥 Difficulty:</strong> {task.difficulty || 'Not specified'}</p>
               </div>
@@ -103,7 +102,7 @@ export default function TaskCard({ task }) {
             </div>
           </div>
 
-          <div className="mt-6 flex">
+          {/* <div className="mt-6 flex">
             <p className="text-lg font-semibold text-gray-800 mb-2">💡 How to do it?</p>
             <button
               onClick={() => setShowHowToDo(true)}
@@ -111,7 +110,7 @@ export default function TaskCard({ task }) {
             >
               Click
             </button>
-          </div>
+          </div> */}
         </div>
       ) : (
         // --- Page 2: How To Do It ---

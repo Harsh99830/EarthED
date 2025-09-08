@@ -154,54 +154,100 @@ function PublicSpeaking() {
                         className="w-full"
                     >
                         <div className="grid grid-cols-1 mt-10 gap-5 mb-10">
-                            {/* Go to Module */}
-                            <div 
-                                className="relative overflow-hidden rounded-3xl p-8 cursor-pointer transform transition-all duration-300 hover:scale-[1.01] hover:shadow-lg bg-white border-t border-blue-100"
-                                style={{
-                                    minHeight: '300px',
-                                    display: 'flex',
-                                    flexDirection: 'column',
-                                }}
-                            >
-                                {/* Header */}
-                                <div className="flex items-center mb-6">
-                                    <div className="bg-blue-50 rounded-full p-3">
-                                        <span className="text-2xl">📚</span>
-                                    </div>
-                                    <h3 className="text-xl font-semibold text-slate-800 ml-4">Go to Module</h3>
-                                </div>
-                                
-                                {/* Content */}
-                                <div className="flex-1 flex flex-col justify-center">
-                                    <div className="relative">
-                                        {/* Decorative shapes */}
-                                        <div 
-                                            className="absolute opacity-30 rounded-full transform -rotate-12"
-                                            style={{
-                                                bottom: '30px',
-                                                left: '30px',
-                                                width: '150px',
-                                                height: '100px',
-                                                backgroundColor: 'rgba(74, 158, 255, 0.3)',
-                                                borderRadius: '50px'
-                                            }}
-                                        ></div>
-                                        <div 
-                                            className="absolute opacity-20 rounded-full transform rotate-12"
-                                            style={{
-                                                top: '30px',
-                                                right: '30px',
-                                                width: '180px',
-                                                height: '120px',
-                                                backgroundColor: 'rgba(74, 158, 255, 0.3)',
-                                                borderRadius: '50px'
-                                            }}
-                                        ></div>
-                                        
-                                        
-                                    </div>
-                                </div>
-                            </div>
+                           {/* Go to Module */}
+<div 
+    className="relative overflow-hidden rounded-3xl p-8 cursor-pointer transform transition-all duration-300 hover:scale-[1.01] hover:shadow-lg bg-blue-600 border-t border-blue-100"
+    style={{
+        minHeight: '300px',
+        display: 'flex',
+        flexDirection: 'column',
+    }}
+>
+    {/* Header */}
+    <div className="mb-6">
+        <p className="text-lg text-blue-100 font-medium">Current Module</p>
+        <div className="flex items-center">
+            <div className="bg-white rounded-full p-3">
+                <span className="text-2xl">📚</span>
+            </div>
+            <div className="ml-4">
+                <h3 className="text-2xl font-bold text-white">Green Habits</h3>
+            </div>
+        </div>
+    </div>
+    
+    {/* Content */}
+    <div className="flex-1 flex flex-col justify-center">
+        <div className="relative">
+            {/* Decorative shapes */}
+            <div 
+                className="absolute opacity-30 rounded-full transform -rotate-12"
+                style={{
+                    bottom: '30px',
+                    left: '30px',
+                    width: '150px',
+                    height: '100px',
+                    backgroundColor: 'rgba(255, 255, 255, 0.3)',
+                    borderRadius: '50px'
+                }}
+            ></div>
+            <div 
+                className="absolute opacity-20 rounded-full transform rotate-12"
+                style={{
+                    top: '30px',
+                    right: '30px',
+                    width: '180px',
+                    height: '120px',
+                    backgroundColor: 'rgba(255, 255, 255, 0.3)',
+                    borderRadius: '50px'
+                }}
+            ></div>
+            <div className="relative flex w-full py-8">
+                {/* Left side - Lessons */}
+                <div className="w-1/2 pr-8 text-left">
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Lesson 1: <span className="text-xl font-bold text-yellow-300">Power Saving Habits</span>
+                    </h2>
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Lesson 2: <span className="text-xl font-bold text-yellow-300">Water Warrior</span>
+                    </h2>
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Lesson 3: <span className="text-xl font-bold text-yellow-300">Eco-Hero Diary</span>
+                    </h2>
+                </div>
+                
+                {/* Vertical Line */}
+                <div className="absolute left-1/2 top-1/2 w-0.5 h-4/6 bg-white/40 transform -translate-x-1/2 -translate-y-1/2"></div>
+                
+                {/* Right side - Tasks */}
+                <div className="w-1/2 pl-8 text-left">
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Task 1: <span className="text-xl font-bold text-yellow-300">Power Saving Habits</span>
+                    </h2>
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Task 2: <span className="text-xl font-bold text-yellow-300">Water Warrior</span>
+                    </h2>
+                    <h2 className="text-xl font-bold text-white mb-4">
+                        Task 3: <span className="text-xl font-bold text-yellow-300">Eco-Hero Diary</span>
+                    </h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {/* Bottom content */}
+    <div className="absolute bottom-0 left-0 right-0 text-center">
+        <div className="w-32 h-2 bg-white/40 rounded-full mx-auto mt-4"></div>
+    </div>
+    
+    {/* Blue right arrow button (now white for contrast) */}
+    <button className="absolute bottom-4 right-4 bg-white hover:bg-gray-100 text-blue-600 rounded-full p-3 shadow-lg transition-colors duration-200">
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+        </svg>
+    </button>
+</div>
+
 
                             {/* Mini Task of the Day */}
                             {/* <div 
