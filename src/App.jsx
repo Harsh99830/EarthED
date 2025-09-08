@@ -18,6 +18,8 @@ import ProblemSolving from './Pages/ProblemSolving';
 import C from './Pages/C';
 import SurveyProtectedRoute from './components/SurveyProtectedRoute';
 import ProtectedRoute from './components/ProtectedRoute';
+import Module from './Pages/Module';
+import ModuleQuiz from './Pages/ModuleQuiz';
 
 function App() {
   return (
@@ -73,6 +75,23 @@ function App() {
           element={
             <SurveyProtectedRoute>
               <ProblemSolving />
+            </SurveyProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/module"
+          element={
+            <SurveyProtectedRoute>
+              <Module/>
+            </SurveyProtectedRoute>
+          }
+        />
+        <Route
+          path="/module/quiz"
+          element={
+            <SurveyProtectedRoute>
+              <ModuleQuiz />
             </SurveyProtectedRoute>
           }
         />
