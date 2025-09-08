@@ -31,18 +31,11 @@ function App() {
           path="/home"
           element={
             
-              <Home />
+              <PublicSpeaking />
            
           }
         />
-        <Route
-          path="/public-speaking"
-          element={
-            
-              <PublicSpeaking />
-            
-          }
-        />
+       
         <Route
           path="/data-science"
           element={
